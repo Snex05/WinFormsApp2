@@ -61,7 +61,39 @@
                 result += "จังหวัด = " + data[i, 2] + Environment.NewLine;
             }
             textBox2.Text = result;
-            MessageBox.Show(result,"ข้อมูลใน Array 2 มิติ");
+            MessageBox.Show(result, "ข้อมูลใน Array 2 มิติ");
+        }
+
+        private void textBox2_TextChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void btnShow_Click(object sender, EventArgs e)
+        {
+          txtResult.Clear();
+            int[][] Array = new int[][]
+            {
+                new int[]{1, 3, 5, 7, 9},
+                new int[]{0, 2, 4, 6},
+                new int[]{11, 22,}
+            };
+            //วนลูปแต่ละชุดของ ARRAY
+            for (int i=0; i<Array.Length; i++)
+            {
+                int sum = 0;
+                txtResult.AppendText("ชุดที่ " + (i + 1) + " : ");
+
+                //วนลูปสมาชิกในแต่ละชุด
+                for (int j=0; j< Array[i].Length; j++)
+                {
+                    txtResult.AppendText(Array[i][j] + " ");
+                    sum += Array[i][j];
+                }
+                txtResult.AppendText(Environment.NewLine);
+                txtResult.AppendText("=> ผลรวม = " + sum + Environment.NewLine);
+                txtResult.AppendText("---END---" + Environment.NewLine + Environment.NewLine);
+            }
         }
     }
 }

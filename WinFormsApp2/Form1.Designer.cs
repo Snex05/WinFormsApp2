@@ -38,6 +38,8 @@
             lblMax = new Label();
             button2 = new Button();
             textBox2 = new TextBox();
+            btnShow = new Button();
+            txtResult = new TextBox();
             SuspendLayout();
             // 
             // textBox1
@@ -46,7 +48,7 @@
             textBox1.Location = new Point(25, 61);
             textBox1.Multiline = true;
             textBox1.Name = "textBox1";
-            textBox1.Size = new Size(216, 461);
+            textBox1.Size = new Size(216, 349);
             textBox1.TabIndex = 0;
             // 
             // label1
@@ -124,7 +126,7 @@
             // button2
             // 
             button2.BackColor = SystemColors.ActiveCaption;
-            button2.Location = new Point(569, 28);
+            button2.Location = new Point(497, 279);
             button2.Name = "button2";
             button2.Size = new Size(161, 66);
             button2.TabIndex = 9;
@@ -135,18 +137,41 @@
             // textBox2
             // 
             textBox2.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
-            textBox2.Location = new Point(428, 100);
+            textBox2.Location = new Point(384, 351);
             textBox2.Multiline = true;
             textBox2.Name = "textBox2";
-            textBox2.Size = new Size(455, 235);
+            textBox2.Size = new Size(409, 288);
             textBox2.TabIndex = 10;
+            textBox2.TextChanged += textBox2_TextChanged;
+            // 
+            // btnShow
+            // 
+            btnShow.BackColor = Color.Aquamarine;
+            btnShow.Location = new Point(930, 279);
+            btnShow.Name = "btnShow";
+            btnShow.Size = new Size(161, 66);
+            btnShow.TabIndex = 11;
+            btnShow.Text = "ShowArray";
+            btnShow.UseVisualStyleBackColor = false;
+            btnShow.Click += btnShow_Click;
+            // 
+            // txtResult
+            // 
+            txtResult.Location = new Point(800, 351);
+            txtResult.Multiline = true;
+            txtResult.Name = "txtResult";
+            txtResult.ScrollBars = ScrollBars.Vertical;
+            txtResult.Size = new Size(443, 288);
+            txtResult.TabIndex = 12;
             // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.MistyRose;
-            ClientSize = new Size(953, 598);
+            ClientSize = new Size(1249, 651);
+            Controls.Add(txtResult);
+            Controls.Add(btnShow);
             Controls.Add(textBox2);
             Controls.Add(button2);
             Controls.Add(lblMax);
@@ -176,5 +201,7 @@
         private Label lblMax;
         private Button button2;
         private TextBox textBox2;
+        private Button btnShow;
+        private TextBox txtResult;
     }
 }
